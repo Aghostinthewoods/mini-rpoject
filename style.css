@@ -93,6 +93,7 @@ SOCIAL
 .section__card--about {
   background-color: #ffeaaf;
   border-radius: 0 16px 16px 0;
+  border-right: 20px solid#badcee;
 }
 
 .section__description {
@@ -103,6 +104,12 @@ SOCIAL
 .about__row {
   justify-content: start;
 }
+
+.section__img--wrapper {
+  width: 60%
+  PADDING: 0 24px;
+}
+
 
 /* 
 
