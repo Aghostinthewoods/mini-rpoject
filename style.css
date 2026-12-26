@@ -81,7 +81,7 @@ SOCIAL
 }
 
 .section__card {
-  border: 1.5 dashed #cbd5e1;
+  border: 1.5px dashed #cbd5e1;
   padding: 40px 20px;
   width: 100%;
   max-width: 1200px;
