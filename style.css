@@ -73,15 +73,15 @@ SOCIAL
 */
 
 #about,
-#soocial {
+#social {
   padding: 24px 0;
   max-width: 1200px;
   max-width: 1200 px;
   margin: 0 auto;
 }
 
-.section_card {
-  border: 1.5 daahed #cbd5e1;
+.section__card {
+  border: 1.5 dashed #cbd5e1;
   padding: 40px 20px;
   width: 100%;
   max-width: 1200px;
@@ -90,12 +90,11 @@ SOCIAL
   align-items: center;
   justify-content: center;
 }
-.section__card-- about {
-  bordeer-radius: 0 16px 16px 0;__card--about {
-    background-color: #ffeaaf;
-  }
-  .section
+.section__card--about {
+  background-color: #ffeaaf;
+  border-radius: 0 16px 16px 0;
 }
+
 .section__description {
   display: flex;
   justify-content: center;
