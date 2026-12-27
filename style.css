@@ -6,13 +6,13 @@
   padding: 0;
   margin: 0;
   box-sizing: border-box;
-  font-family: "Manrope", sans-serif;
-  font-weight: 500;
 }
 
 body {
   background-color: #edf1f1;
   color: #1a234d;
+  font-family: "Manrope", sans-serif;
+  font-weight: 500;
 }
 
 a {
@@ -25,47 +25,38 @@ a {
 
 ul {
   display: flex;
+  align-items: center;
+  gap: 16px;
 }
 
 li {
-  list-style-type: none;
-  padding-left: 16px;
+  list-style: none;
+  padding-left: 0;
 }
 
 h1 {
   font-size: 60px;
+  font-weight: 700;
 }
 
 button,
 .hero__description--button {
   background-color: #c231c2;
-
   width: 95%;
-
   color: white;
-
   border: none;
-
   padding: 8px 16px;
-
   font-size: 24px;
-
   cursor: pointer;
-
   border-radius: 10px;
-
   font-family: "Space Mono", monospace;
-
   margin: 0 auto;
-
-  display: inline-block;
-
+  display: block;
   text-align: center;
-
   text-decoration: none;
 }
 
-/* 
+/*
 
 ABOUT
 SOCIAL
@@ -76,7 +67,6 @@ SOCIAL
 #social {
   padding: 24px 0;
   max-width: 1200px;
-  max-width: 1200 px;
   margin: 0 auto;
 }
 
@@ -90,10 +80,16 @@ SOCIAL
   align-items: center;
   justify-content: center;
 }
+
 .section__card--about {
   background-color: #ffeaaf;
   border-radius: 0 16px 16px 0;
-  border-right: 20px solid#badcee;
+  border-right: 20px solid #badcee;
+}
+.section__card--social{
+  bore-radius: 0 16px 16px 0;
+  background-color# #badcee;
+  borde-right: 20px solid #ef4810;
 }
 
 .section__description {
@@ -101,19 +97,36 @@ SOCIAL
   justify-content: center;
   align-items: center;
 }
+
 .about__row {
-  justify-content: start;
+  justify-content: flex-start;
+}
+
+.section__title {
+  margin-bottom: 16px;
+  font-family: "Space Mono", monospace;
+  letterr-spacing: 8px;
 }
 
 .section__img--wrapper {
-  width: 60%
-  PADDING: 0 24px;
+  width: 60%;
+  padding: 0 24px;
 }
 
+.section__description--wrapper {
+  width: 70%;
+  padding: 0 24px;
+}
 
-/* 
+.section__description--para {
+  font-size: 24x;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
 
-NAV 
+/*
+
+NAV
 
 */
 
