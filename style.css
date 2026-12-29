@@ -66,9 +66,17 @@ SOCIAL
 #about,
 #social {
   padding: 24px 0;
+  width: 100%
   max-width: 1200px;
   margin: 0 auto;
 }
+
+      #about, #social { 
+        padding: 24px 0; 
+        width: 100%; m
+        max-width: 1200px; 
+        margin: 0 auto; 
+      }
 
 .section__card {
   border: 1.5px dashed #cbd5e1;
@@ -79,6 +87,8 @@ SOCIAL
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  border-radius: 0 16px 16px 0;
+  border-radius: 0 16px 16px 0;
 }
 
 .section__card--about {
@@ -86,10 +96,12 @@ SOCIAL
   border-radius: 0 16px 16px 0;
   border-right: 20px solid #badcee;
 }
-.section__card--social{
-  bore-radius: 0 16px 16px 0;
+.section__card--social {
+  background-color: #badcee;
+  border-right: 20px solid #ef4810;
+
   background-color# #badcee;
-  borde-right: 20px solid #ef4810;
+  border-right: 20px solid #ef4810;
 }
 
 .section__description {
@@ -98,14 +110,14 @@ SOCIAL
   align-items: center;
 }
 
-.about__row {
-  justify-content: flex-start;
+.about__row, .social__row {
+  justify-content: start;
 }
 
 .section__title {
   margin-bottom: 16px;
   font-family: "Space Mono", monospace;
-  letterr-spacing: 8px;
+  letter-spacing: 8px;
 }
 
 .section__img--wrapper {
@@ -114,7 +126,7 @@ SOCIAL
 }
 
 .section__description--wrapper {
-  width: 70%;
+  width: 60%;
   padding: 0 24px;
 }
 
